@@ -11,10 +11,15 @@ After passing the AWS Certified Cloud Practitioner exam (CLF-C02) in November 20
 ## Architecture
 
 ```
-Visitor  -->  Amazon CloudFront (HTTPS, edge locations)  -->  Amazon S3 (private bucket, index.html)
-                         ^
-                         |  Origin Access Control (OAC)
-                         |  Only CloudFront may read the bucket
+Visitor
+   |
+   v
+Amazon CloudFront (HTTPS, edge locations)
+   |   Origin Access Control (OAC):
+   |   only CloudFront may read the bucket
+   v
+Amazon S3 (private bucket, index.html)
+
 ```
 
 | Service | Role |
