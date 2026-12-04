@@ -47,6 +47,9 @@ Amazon S3 (private bucket, index.html)
 
 Pay-as-you-go CloudFront and a single small S3 object. A page this small stays within the CloudFront monthly free allowance.
 
+
+Checked the Billing page after launch: estimated bill USD 0.00
+
 ## What's next
 
 - Rebuild this with infrastructure as code (CloudFormation or Terraform).
